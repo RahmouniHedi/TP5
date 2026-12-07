@@ -1,0 +1,9 @@
+# IDE and generated build output
+**/.idea/
+**/target/
+**/build/
+**/.gradle/
+**/.git-preserve/
+
+# Local logs
+*.log
